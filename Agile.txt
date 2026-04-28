@@ -1,0 +1,13 @@
+import random
+
+print("🎲 Random Story Generator 🎲")
+
+names = ["Alex", "Sam", "Riya", "Jordan", "Taylor"]
+places = ["a jungle", "a spaceship", "an ancient temple", "a haunted house", "a secret lab"]
+actions = ["found a hidden treasure", "met an alien", "uncovered a mystery", "escaped a danger", "discovered a secret power"]
+
+name = random.choice(names)
+place = random.choice(places)
+action = random.choice(actions)
+
+print(f"\nOne day, {name} went to {place} and {action}!")
